@@ -1,0 +1,4 @@
+Timestamp,Image_File,Clinical_Prediction,Confidence_Score,Physician_Action,Justification_Notes
+2026-06-16 10:08:41,4 no.jpg,Healthy Brain (No Tumor Detected),80.83%,Verify & Authorize,yes true
+2026-06-19 16:40:09,Y9.jpg,Brain Tumor Detected,99.67%,Verify & Authorize,"the result is true 
+"

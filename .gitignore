@@ -1,0 +1,14 @@
+
+*.h5
+medical_brain_tumor_model.h5
+
+
+dataset/
+*.zip
+
+
+__pycache__/
+*.pyc
+.env
+venv/
+.vscode/
